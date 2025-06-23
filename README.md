@@ -27,7 +27,16 @@ GITHUB_USERNAME=your_github_username
 
 ---
 
-3. `vercel` 배포 후 `README`에 추가
+3. `vercel` 배포
+
+vercel > Settings > Envirement Variables에 `.env` 파일에 추가한 내용 추가
+
+![image](https://github.com/user-attachments/assets/2f0bd19f-f78d-4cb9-82f0-196990374b20)
+
+---
+
+4. `README`에 추가 (username/username/README.md)
+
 ```md
 <-- Other -->
 
